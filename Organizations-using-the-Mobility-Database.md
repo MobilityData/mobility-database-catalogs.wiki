@@ -2,4 +2,4 @@ The vision for this project is to provide a collaborative platform for GTFS stak
 
 Sharing publicly that your organization is using the Mobility Database not only will encourage others to do so and lead to more efficient collaboration, but it also makes the contributors here see the impact of their work.
 
-If your organization isn't on the list, [➡️ please fill out this form](https://forms.gle/Cz4nrZwnRhmhtRSm9) to add it, many thanks!
+If your organization isn't on the list, [➡️ please fill out this form](https://forms.gle/fBNkeUKeoWxFS8yk7) to add it, many thanks!
